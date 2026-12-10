@@ -12,7 +12,7 @@
         }
     }'
   corsOrigin: =Origin
-  version: 8.4.0.2
+  version: 8.4.0.3
   ↓void [connectors.SqlConnector]: 🗏 connectors/void.yaml
   ↓formssource_getData [sequences.GenericSequence]: 🗏 sequences/formssource_getData.yaml
   ↓project [references.ProjectSchemaReference]: 
