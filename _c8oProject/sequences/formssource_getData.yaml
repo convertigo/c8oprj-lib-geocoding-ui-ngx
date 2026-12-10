@@ -1,5 +1,6 @@
 comment: |
   '{
+      "wideLogo": true,
       "en": {
           "displayName": "<p>Display health services in Île de France</p>",
           "comment": "<div>Allows you to list the health services around you, and then display them in a map, or in a list</div>"
